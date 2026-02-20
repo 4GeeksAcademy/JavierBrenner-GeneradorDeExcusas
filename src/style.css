@@ -3,3 +3,10 @@
 body{
     background: white;
 }
+
+.texto {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: auto;
+    margin-top: 300px;
+}
